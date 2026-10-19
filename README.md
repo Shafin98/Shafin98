@@ -14,11 +14,11 @@ I'm **Shafin Ahad Siam**, currently working as a **Backend Engineer** at YUM Stu
 - VPS-based production deployment using **Coolify**, **Gunicorn**, and **Nginx**
 
 🎯 **Currently Building**
-- 🏗 **YUM Studio Modular Monolith ERP** — currently developing its frontend with **Next.js**
+- 🏗 **YUM Studio Modular Monolith ERP** — currently in development**
 
 📚 **Currently Learning**
 AI/ML Engineering · Next.js
-*(learning Next.js hands-on while building the ERP frontend)*
+*(learning Next.js for building frontend projects)*
 
 ---
 
