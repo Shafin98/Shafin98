@@ -77,7 +77,7 @@ Backend development for Ten Piece, focused on payment integration using the **Re
   <a href="https://github.com/Shafin98"><img src="https://img.icons8.com/clouds/100/000000/github.png" width="50"/></a>
   <a href="https://www.linkedin.com/in/shafinahadsiam/"><img src="https://img.icons8.com/clouds/100/000000/linkedin.png" width="50"/></a>
   <a href="mailto:98sasiam@gmail.com"><img src="https://img.icons8.com/clouds/100/000000/gmail.png" width="50"/></a>
-  <a href="https://shafinahadsiam.netlify.app/"><img src="https://img.icons8.com/clouds/100/000000/domain.png" width="50"/></a>
+  <a href="https://shafin-ahad-siam.yum-studio.com/"><img src="https://img.icons8.com/clouds/100/000000/domain.png" width="50"/></a>
 </p>
 
 ---
